@@ -34,20 +34,6 @@ Pour jouer, utilise les flèches gauche et droite (ou Q/A et D) pour déplacer l
 
 Le site est statique. Les bibliothèques JavaScript et CSS sont incluses dans le dépôt, sans dépendances à installer ni compilation.
 
-## Lancer le site en local
-
-Avec Git et Python 3 installés :
-
-```bash
-git clone https://github.com/Enzo131106/Portfolio.git
-cd Portfolio
-python -m http.server 8000
-```
-
-Ouvre ensuite [http://localhost:8000](http://localhost:8000) dans ton navigateur. Selon ton installation de Python, utilise `python3` ou `py` à la place de `python`.
-
-Il vaut mieux passer par un serveur HTTP local plutôt que d’ouvrir directement `index.html`, notamment pour les modules JavaScript.
-
 ## Organisation du code
 
 ```text
